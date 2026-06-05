@@ -1,0 +1,286 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #FAF7F3;
+}
+header img {
+    width: 200px;
+}
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none; 
+    line-height: normal;
+}
+nav a {
+    text-decoration: none;
+    color: black;
+    border: 1px solid black;
+    padding: 6px 12px;
+    background-color: #fcfbf9 ;
+}
+header div a {
+    margin-left: 15px;
+    color: black;
+    font-size: 18px;
+}
+.hero-comunidad {
+    background-image: url("../img/comunidad.webp");
+    height: 500px;
+    background-size: cover;
+    background-position: center 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-comunidad h1 {
+    color: white;
+    font-size: 70px;
+    font-family: 'Dela Gothic One', sans-serif;
+}
+.club {
+    background-color: #f3d48a;
+    padding: 50px;
+}
+.club h2 {
+    font-family: 'Poller One', sans-serif;
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+.club p {
+    max-width: 900px;
+    font-size: 28px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+.club button {
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 15px 35px;
+    font-size: 20px;
+}
+.titulo-club {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+.iconos {
+    display: flex;
+    gap: 15px;
+     margin-bottom: 30px;
+}
+.iconos img {
+    width: 65px;
+}
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px;
+}
+.post {
+    position: relative;
+}
+
+.foto {
+    width: 250px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.perfil {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.user {
+    color: white;
+    font-family: 'Poller One', sans-serif;
+}
+.tag {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    font-family: 'Poller One', sans-serif;
+}
+
+.opiniones {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px;
+}
+.review {
+    width: 300px;
+    border: 2px solid rgb(116, 116, 116);
+    border-radius: 20px;
+    padding: 25px;
+    background-color: #F5F5F5;
+}
+.review h3 {
+    font-family: 'Poller One', sans-serif;
+    margin-bottom: 10px;
+}
+.stars {
+    color: gold;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+.review p {
+    line-height: 1.5;
+}
+footer {
+  background: #FAF7F3;
+  padding: 40px 60px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-top: 1px solid #ccc;
+}
+
+footer h3 {
+   margin-top: 0;
+   font-family: 'Dela Gothic One', sans-serif;
+   margin-bottom: 20px;
+
+}
+
+footer h4{
+    margin-bottom: 20px;
+}
+
+footer input {
+  padding: 10px;
+  width: 220px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+footer button {
+  padding: 10px 18px;
+  background: #7b4b34;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+footer p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+/* ===================== */
+/* RESPONSIVE MOVIL */
+/* ===================== */
+
+@media (max-width: 768px) {
+
+    /* HEADER */
+    header {
+        flex-direction: column;
+        gap: 20px;
+
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+
+        text-align: center;
+    }
+
+    /* HERO */
+    .hero h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    /* BENEFICIOS */
+    #beneficios {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    /* PRODUCTOS */
+    .productos {
+        justify-content: center;
+    }
+
+    .productos article {
+        width: 45%;
+    }
+
+    /* CAPSULAS */
+    .capsulas {
+        justify-content: center;
+    }
+
+    .capsulas article {
+        width: 45%;
+    }
+
+    /* APRENDE */
+    .aprende {
+        flex-direction: column;
+    }
+
+    .aprende article {
+        width: 100%;
+    }
+
+    /* PACK */
+    .pack-content {
+        flex-direction: column;
+    }
+
+    .texto,
+    .imagen {
+        width: 100%;
+    }
+
+    .imagen {
+        border-left: none;
+        border-top: 2px solid black;
+    }
+
+    /* GALERIA */
+    .galeria {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* RESEÑAS */
+    .opiniones {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* FOOTER */
+    footer {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+}

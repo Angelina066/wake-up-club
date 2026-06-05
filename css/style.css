@@ -1,0 +1,532 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #FAF7F3;
+}
+header img {
+    width: 200px;
+}
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none; 
+    line-height: normal;
+}
+nav a {
+    text-decoration: none;
+    color: black;
+    border: 1px solid black;
+    padding: 6px 12px;
+    background-color: #fcfbf9 ;
+}
+header div a {
+    margin-left: 15px;
+    color: black;
+    font-size: 18px;
+}
+#hero {
+    height: 500px;
+    background-image: url("../img/fondo_inicio_grande.jpg"); 
+    background-size: 100%;
+    background-position: center 55%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+    text-align: center;
+    color: white;
+    border: 2px solid black;
+}
+#hero h2 {
+    font-family: 'Gayathri', sans-serif;
+    font-size: 30px;
+    width: 60%;
+    margin-bottom: 10px;
+    text-shadow: black;
+}
+#hero button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 1px solid black;
+    background-color: white;
+}
+#hero a{
+    color: black;
+}
+
+#beneficios {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 20px;
+    background-color:#FAF7F3;
+}
+#beneficios div {
+    width: 30%;
+}
+#beneficios i {
+    font-size: 25px;
+    margin-bottom: 10px;
+    display: block; 
+}
+#beneficios p {
+    font-family: 'Poller One', sans-serif;
+    margin-bottom: 5px;
+}
+#beneficios small {
+    color: gray;
+    font-size: 16px;
+}
+#novedades {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 50px; 
+    padding: 40px;
+    background-color: #dfe9d5;
+    border: 2px solid black;
+}
+#novedades div {
+    width: 18%;
+}
+#novedades h2 {
+    font-family: 'Poller One', sans-serif;
+    font-size: 35px;
+}
+
+#novedades h3 {
+    font-family: 'Gayathri', sans-serif;
+    font-size: 20px;
+}
+
+#novedades h4 {
+    font-family: 'Dela Gothic One', sans-serif;
+    font-size: 25px;
+}
+#novedades article {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+}
+#novedades > img {
+    width: 280px;
+}
+#novedades article img {
+    width: 80px;
+    margin-top: 10px;
+    display: block; 
+}
+#novedades button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: black;
+    color: white;
+}
+.titulo-cafes {
+    font-family: 'Gayathri', sans-serif;
+    font-size: 30px;
+    margin-top: 30px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+.cafes {
+    display: flex;
+    flex-wrap: wrap;
+    /* justify-content: center; */
+    gap: 20px;
+    padding: 30px;
+    border: 2px solid black;
+}
+.cafes article {
+    width: 180px;
+    height: 320px;
+    text-align: center;
+    background-color: #FAF7F3;
+    padding: 10px;
+    border: 2px solid black;
+}
+.cafes img {
+    width: 180px;
+    height: 250px;
+    object-fit: cover;
+}
+.cafes h3 {
+    margin-top: 10px;
+    font-family: 'Dela Gothic One', sans-serif;
+    font-size: 17px;
+    
+}
+.pais {
+    font-size: 12px;
+    color: gray;
+}
+.precio {
+    font-weight: bold;
+}
+#valores{
+    height: 600px;
+    background-image: url(../img/valores\ \(2\).jpg);
+    filter: contrast(80%);
+    background-size: 100%;
+    background-position: center 53%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+    text-align: center;
+    color: white;
+    border: 2px solid black;
+}
+#valores h3{
+    font-size: 25px;
+    font-family: 'Gayathri', sans-serif;
+}
+#valores h2{
+    font-family: 'Dela Gothic One', sans-serif;
+    font-size: 75px;
+    text-shadow: 5px black;
+}
+#valores p{
+    font-size: 25px;
+    font-family: 'Gayathri', sans-serif;
+}
+.titulo-aprende{
+    font-family: 'Gayathri', sans-serif;
+    margin-top: 14px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+.aprende {
+    display: flex;
+    width: 100%;
+}
+.aprende article {
+    flex: 1;
+    display: flex;              
+    flex-direction: column;    
+    justify-content: center;   
+    align-items: center;        
+    padding: 40px 20px;
+    text-align: center;
+    border: 1.5px solid black;
+}
+.aprende h3 {
+    font-family: 'Dela Gothic One', sans-serif;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+.aprende img {
+    width: 140px;   
+    margin: 20px 0;
+}
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+}
+.moka {
+    background-color: #f2c879;
+}
+
+.v60 {
+    background-color: #e48b6a;
+}
+
+.cafetera {
+    background-color: #a8c39e;
+}
+#sostenibilidad{
+    height: 600px;
+    background-image: url(../img/sostenibilidad.jpg);
+    filter: contrast(80%);
+    background-size: 100%;
+    background-position: center 53%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;     
+    text-align: center;
+    color: white;
+    border: 2px solid black;
+}
+#sostenibilidad h3{
+    font-size: 25px;
+    font-family: 'Gayathri', sans-serif;
+}
+#sostenibilidad h2{
+     font-family: 'Dela Gothic One', sans-serif;
+     font-size: 75px;
+}
+#sostenibilidad p{
+    font-size: 25px;
+    font-family: 'Gayathri', sans-serif;
+}
+#sostenibilidad button{
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 1px solid black;
+    background-color: #FAF7F3;
+    color: black;
+    text-decoration: none;
+}
+footer {
+  background: #FAF7F3;
+  padding: 40px 60px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-top: 1px solid #ccc;
+}
+
+footer h3 {
+   margin-top: 0;
+   font-family: 'Dela Gothic One', sans-serif;
+   margin-bottom: 20px;
+
+}
+
+footer h4{
+    margin-bottom: 20px;
+}
+
+footer input {
+  padding: 10px;
+  width: 220px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+footer button {
+  padding: 10px 18px;
+  background: #7b4b34;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+footer p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+@media (max-width: 414px) {
+
+header{
+    display: grid;
+    grid-template-columns: 60px 1fr 70px;
+    align-items: center;
+    padding: 8px 10px;
+    gap: 5px;
+}
+
+header img{
+    width: 55px;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    padding: 0;
+}
+
+nav a{
+    font-size: 10px;
+}
+
+header div{
+    display: flex;
+    justify-content: flex-end;
+    gap: 6px;
+    font-size: 14px;
+}
+
+#hero{
+    height: 160px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 10px;
+}
+
+#hero h2{
+    font-size: 16px;
+    line-height: 1.2;
+    max-width: 90%;
+}
+
+#hero button{
+    font-size: 11px;
+    padding: 6px 10px;
+}
+#beneficios{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 12px;
+    text-align: center;
+}
+
+#beneficios div i{
+    font-size: 18px;
+}
+
+#beneficios p{
+    font-size: 12px;
+}
+
+#beneficios small{
+    font-size: 10px;
+}
+#novedades{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 12px;
+}
+
+#novedades h2{
+    font-size: 18px;
+}
+
+#novedades h3{
+    font-size: 14px;
+}
+
+#novedades article{
+    display: grid;
+    gap: 6px;
+}
+
+#novedades h4{
+    font-size: 13px;
+}
+
+#novedades p{
+    font-size: 12px;
+}
+
+#novedades button{
+    font-size: 10px;
+    padding: 5px 8px;
+}
+
+#novedades img{
+    width: 120px;
+    justify-self: center;
+}
+.cafes{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 10px;
+}
+
+.cafes article{
+    display: grid;
+    gap: 4px;
+    text-align: center;
+}
+
+.cafes img{
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cafes h3{
+    font-size: 12px;
+}
+
+.cafes p{
+    font-size: 10px;
+}
+#valores{
+    padding: 12px;
+    text-align: center;
+}
+
+#valores h2{
+    font-size: 16px;
+}
+
+#valores p{
+    font-size: 12px;
+}
+.aprende{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 12px;
+}
+
+.aprende article{
+    display: grid;
+    justify-items: center;
+    gap: 6px;
+    padding: 10px;
+}
+
+.aprende img{
+    width: 60px;
+}
+
+.aprende h3{
+    font-size: 12px;
+}
+
+.aprende .btn{
+    font-size: 10px;
+}
+#sostenibilidad{
+    padding: 12px;
+    text-align: center;
+}
+
+#sostenibilidad h2{
+    font-size: 16px;
+}
+
+#sostenibilidad p{
+    font-size: 12px;
+}
+footer{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 15px 12px;
+    text-align: center;
+}
+
+footer h3,
+footer h4{
+    font-size: 12px;
+}
+
+footer p{
+    font-size: 11px;
+}
+
+footer input,
+footer button{
+    width: 100%;
+    font-size: 11px;
+    padding: 6px;
+}
+
+}

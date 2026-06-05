@@ -1,0 +1,241 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #FAF7F3;
+}
+header img {
+    width: 200px;
+}
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none; 
+    line-height: normal;
+}
+nav a {
+    text-decoration: none;
+    color: black;
+    border: 1px solid black;
+    padding: 6px 12px;
+    background-color: #fcfbf9 ;
+}
+header div a {
+    margin-left: 15px;
+    color: black;
+    font-size: 18px;
+}
+
+.hero {
+    padding: 20px;
+}
+.hero h3 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Dela Gothic One', sans-serif;
+}
+
+.hero h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-start; 
+    font-family: 'Gayathri', sans-serif;
+}
+
+.hero img {
+    width: 40px;
+}
+.productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.productos article {
+    width: 200px;
+    box-sizing: border-box;
+    border: 2px solid black;
+    text-align: center;
+    padding: 0;
+    background-color: white;
+}
+.productos img {
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
+}
+.productos h3 {
+    font-family: 'Dela Gothic One', sans-serif;
+    margin: 10px 0;
+}
+.productos p {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.titulo-capsulas {
+    font-family: 'Gayathri', sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-start;
+    margin-left: 20px;
+    margin-top: 25px;
+}
+.titulo-capsulas img{
+    width: 40px;
+}
+.capsulas {
+    padding: 30px;
+}
+.capsulas h2 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Gayathri', sans-serif;
+    margin-bottom: 20px;
+}
+.capsulas h2 img {
+    width: 20px;
+}
+.capsulas article {
+    width: 200px;
+    border: 2px solid black;
+    text-align: center;
+    background-color: white;
+    margin-left: 50px;
+}
+.capsulas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.capsulas article img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+.capsulas h3 {
+    margin: 10px 0;
+    font-family: 'Dela Gothic One', sans-serif;
+}
+.capsulas p {
+    margin-bottom: 10px;
+}
+
+.pack {
+    padding: 40px;
+}
+.pack-box {
+    background-color: #BCD9B4;
+    border: 2px solid black;
+}
+.pack-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid black;
+    padding: 15px;
+}
+.pack-header h2 {
+    margin-left: 15px;
+    font-size: 25px;
+    font-family: 'Dela Gothic One', sans-serif;
+    color: #4D2920;
+}
+.pack-header p{
+    margin: 10px;
+    font-size: 25px;
+     font-family: 'Gayathri', sans-serif;
+}
+.pack-header span {
+    font-weight: bold;
+}
+.pack-content {
+    background-color: #fcfbf9;
+    height: 500px;
+    display: flex;
+    align-items: stretch;
+}
+.texto {
+    font-size: 20px;
+    width: 60%;
+    padding: 40px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+}
+.texto h3 {
+    font-family: 'Dela Gothic One', sans-serif;
+    margin-top: 25px; 
+    margin-bottom: 5px;
+}
+.texto p {
+    margin-bottom: 15px; 
+}
+.imagen {
+    width: 40%;
+    border-left: 2px solid black;
+}
+.imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+footer {
+  background: #FAF7F3;
+  padding: 40px 60px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-top: 1px solid #ccc;
+}
+footer h3 {
+   margin-top: 0;
+   font-family: 'Dela Gothic One', sans-serif;
+   margin-bottom: 20px;
+
+}
+footer h4{
+    margin-bottom: 20px;
+}
+footer input {
+  padding: 10px;
+  width: 220px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+footer button {
+  padding: 10px 18px;
+  background: #7b4b34;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+footer p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+.intensidad {
+    display: flex;
+    gap: 6px;
+    margin: 10px 0 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap; 
+}
+.intensidad img {
+    width: 25px;
+    height: 26px;
+    object-fit: contain;
+}
